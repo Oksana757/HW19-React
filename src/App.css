@@ -1,0 +1,48 @@
+/* Основной фон страницы — светло-серый */
+.app-container {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: 700px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form-title {
+  margin-bottom: 30px !important;
+  font-weight: 600 !important;
+}
+
+/* Стилизация полей ввода */
+.ant-input {
+  border-radius: 4px !important;
+  padding: 8px 12px;
+}
+
+/* Синяя кнопка */
+.submit-btn {
+  height: 40px;
+  padding: 0 25px;
+  font-weight: 500;
+  border-radius: 6px !important;
+}
+
+/* Карточка с результатом */
+.result-card {
+  margin-top: 40px;
+  border: 1px solid #f0f0f0 !important;
+  background-color: #fafafa !important;
+  border-radius: 8px !important;
+}
+
+.result-card .ant-typography {
+  font-size: 16px;
+}
